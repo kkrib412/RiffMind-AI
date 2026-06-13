@@ -1,0 +1,6 @@
+{
+  "name": "Audio DNA & Jam Engine",
+  "description": "Analyze your mic's Audio DNA, detect pitch/musical key, and generate smart jamming tracks with an interactive ExoPlayer controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
